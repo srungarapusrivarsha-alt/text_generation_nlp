@@ -42,7 +42,10 @@ generator = pipeline(
 )
 
 
-prompt = st.text_area("✍️ Enter your prompt (e.g., Write a story about friendship)")
+prompt = st.text_area(
+    "✍️ Enter your prompt..",
+    placeholder="Write your text here..."
+    )
 
 
 if st.button("Generate"):
