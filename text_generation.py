@@ -33,8 +33,8 @@ p, label {
 </style>
 """, unsafe_allow_html=True)
 
-st.title("AI Content Generator🤖")
-st.write("🧠 Explore the power of AI-powered text generation")
+st.title("AI Content Generator 🤖")
+st.subheader("🧠 Explore the power of AI-powered text generation")
 
 generator = pipeline(
     "text-generation",
