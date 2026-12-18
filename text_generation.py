@@ -23,6 +23,9 @@ p, label {
     background-color: white !important;
     color: black !important;
 }
+ul, ol, li {
+    color: black !important;
+}
 
 .stButton button {
     background-color:#87CEEB;
